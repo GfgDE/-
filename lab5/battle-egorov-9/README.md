@@ -169,13 +169,3 @@ python demo.py --func cross_in_tray --runs 30        # рисунки в img/ (�
 2. Kirkpatrick S., Gelatt C. D., Vecchi M. P. Optimization by simulated annealing // Science. 1983. Vol. 220. P. 671–680.
 3. Metropolis N. et al. Equation of state calculations by fast computing machines // J. Chem. Phys. 1953. Vol. 21. P. 1087–1092.
 4. Surjanovic S., Bingham D. Virtual Library of Simulation Experiments: Test Functions and Datasets. https://www.sfu.ca/~ssurjano/optimization.html
-
-## Чек-лист перед сдачей
-
-- [x] `optimize(f, bounds, max_nfe, seed, constraints=None, **params)` возвращает `x`, `f`, `nfe`.
-- [x] Внутри `optimize` нет печати и рисования, все случайные числа — от `seed`.
-- [x] Бюджет 10 000 вычислений не превышается ни в одном запуске.
-- [x] `python run.py --runs 30` отрабатывает без ошибок, время одного запуска < 60 с.
-- [x] В `img/` есть `surface.png`, `contour.png`, `convergence.png`, `boxplot.png`.
-- [x] `functions.py` не изменён (на битве используется эталонная копия преподавателя).
-- [x] Заполнены все разделы отчёта, удалены подсказки (осталось вписать ФИО и группу).
